@@ -2,7 +2,7 @@
   "use strict";
 
   const chatElementName = "documentation-chat";
-  const chatApiUrl = window.documentationChatApiUrl ?? "https://ai-api.inovatika.dev/documentation-chat-api/";
+  const chatApiUrl = window.documentationChatApiUrl ?? "https://ai-api.inovatika.dev/kramerius-doc-api/";
   const chatStateChangeEventName = "documentation-chat-state-change";
   const scrollLockClassName = "doc-chat-open";
   const launcherScript = document.currentScript;
@@ -41,11 +41,6 @@
   const chatElement = document.createElement(chatElementName);
   chatElement.setAttribute("api-url", chatApiUrl);
   chatElement.setAttribute("assistant-id", "kramerius");
-  chatElement.setAttribute(
-    "logo-url",
-    new URL("img/kramerius_logo.png", launcherScript.src).href,
-  );
-  chatElement.setAttribute("use-mock-response", "false");
 
   document.body.append(launcher, chatElement);
 
