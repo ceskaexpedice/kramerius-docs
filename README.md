@@ -6,6 +6,7 @@ Zdrojové texty produktové a technické dokumentace systému Kramerius. Stránk
 
 - `mkdocs.yml` obsahuje konfiguraci webu a hlavní navigaci.
 - `docs/` obsahuje zdrojové Markdown stránky a statické soubory.
+- `tools/` obsahuje build dokumentace pro LLM, publisher, build chatovacího UI a spouštěcí skript MkDocs.
 - `requirements.txt` připíná verzi MkDocs Material pro lokální i automatické sestavení.
 - `.github/workflows/publish-pages.yml` publikuje web do větve `gh-pages`.
 
@@ -48,6 +49,16 @@ python -m mkdocs build
 ```
 
 Výstup vznikne ve složce `site/`.
+
+## Aktualizace chatovacího UI
+
+Angular Web Component a jeho profilové assety sestavíte a zkopírujete do `docs/assets/` příkazem:
+
+```powershell
+.\tools\build_documentation_chat_ui.ps1
+```
+
+Skript používá Angular projekt v `C:\VA\Projects\VA\documentation-chat\documentation-chat-ui`. Kopíruje vygenerovaný `main.js` i celý adresář `assets/profiles`, protože chat načítá logo z pevné cesty definované ve frontendovém profilu.
 
 ## Přidání stránky
 
