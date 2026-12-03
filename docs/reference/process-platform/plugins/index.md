@@ -12,12 +12,13 @@ Pluginy Krameria jsou uvedeny v definicnim konfiguracnim souboru ➡️ [lp.st](
 
 REST API procesu uvadi priklady jak naplanovat prislusny proces ➡️ [REST API](../../../reference/api/index.md)
 
+**Následuje výčet hlavních pluginů. Celý seznam bude k dispozici později.**
+
 ## Import
 
 Pluginy určené pro import dat do Krameria.
 
 * [Import FOXML](import-foxml.md)
-* Import NDK METS](import-ndk-mets.md
 
 ## Index - search
 

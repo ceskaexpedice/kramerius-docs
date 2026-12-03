@@ -10,6 +10,10 @@
 
 ### [Service Account](keycloak-service-account.md)
 
+### [Uzivatele](keycloak-users.md)
+
+### [Správa autorizace](keycloak-role-mapping.md)
+
 
 ## Související dokumentace
 

@@ -3,18 +3,21 @@
 Tato část popisuje, jak se bezpečnostní model Krameria nastavuje a spravuje v běžícím systému.
 
 Na rozdíl od technické konfigurace (properties, deployment) jde o **datový model uložený v databázi a externím identity provideru**.
+➡️ [Navody](../../guides/admin/security/index.md)
 
 ---
 
-## Co je spravováno externě
+## Keycloak
+Keycloak je externí komponenta, kterou Kramerius využívá pro autentizaci i autorizaci. Konfigurace spočívá přímo v nastavování
+údajů v prostředí Keycloak a také v nastavování v Krameriu.
+Konfigurace s přímou vazbou na Keycloak ➡️ [Keycloak](keycloak.md)  
 
+### Co je spravováno externě
 - uživatelé
 - role
 - autentizace (login, tokeny)
 
 Kramerius tato data pouze využívá.
-
-➡️ [Keycloak](keycloak.md)
 
 ---
 
@@ -27,36 +30,6 @@ Kramerius obsahuje administrační model pro:
 - definici oprávnění (rights)
 
 Tato data jsou uložena v databázi. Potřebné informace viz navazující dokumentace na konci stránky.
-
-
-### Konfigurační soubor `keycloak.json`
-
-Konfigurace OAuth klienta může být alternativně načítána ze souboru `keycloak.json`.
-
-Soubor keycloak.json definuje propojení Krameria s identity providerem a je uložen v pracovním adresáři Krameria.
-
-```
-{
-  "realm": "kramerius",
-  "auth-server-url": "http://localhost:8083/auth/",
-  "ssl-required": "external",
-  "resource": "krameriusClient",
-  "verify-token-audience": false,
-  "confidential-port": 0,
-  "policy-enforcer": {}
-}
-```
-
-V produkčním prostředí je tedy třeba příslušně upravit hodnoty `secret`  a  `auth-server-url`
-Obsahuje zejména:
-- název realmu
-- URL autentizačního serveru
-- identifikaci klienta
-V produkčním prostředí je nutné upravit zejména:
-- auth-server-url
-- secret pokud je použit
-
----
 
 
 ---

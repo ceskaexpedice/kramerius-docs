@@ -14,6 +14,8 @@ Každý task je samostatná činnost, kterou lze provést nezávisle nebo jako s
 
 ### [Indexace](indexing.md)
 
+### [Vybudovat index z podkladových dat](build-index.md)
+
 ### [Změna příznaku licence](change-policy-flag.md)
 
 ---
