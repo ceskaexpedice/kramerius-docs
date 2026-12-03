@@ -1,6 +1,6 @@
 [Úvod](../../../index.md) > [Návody](../../../guides/index.md) / [Kurátor](../../curator/index.md) / [Úlohy](index.md)
 
-# Spuštění indexace
+# Indexace
 
 Indexace převádí importovaná data do vyhledávací vrstvy systému Kramerius.
 
