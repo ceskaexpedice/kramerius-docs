@@ -50,8 +50,7 @@ Pro události typu přihlášení, získání tokenu je nutné zapnout sledován
 Realm settings > User events settings > Save settings = On 
 ```
 
-
-
+   ![Event keycloak](assets/Keycloak-events.png)
 
 ---
 
