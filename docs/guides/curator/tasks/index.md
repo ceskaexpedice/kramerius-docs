@@ -8,7 +8,7 @@ Každý task je samostatná činnost, kterou lze provést nezávisle nebo jako s
 
 ### [Konfigurace Web klienta](ui-config.md)
 
-### [Migrace indexu](index_migration.md)
+### [Migrace indexu](index-migration.md)
 
 ### [Import](import.md)
 

@@ -21,14 +21,8 @@ Indexace je buď:
 ## Postup spuštění
 
 1. Otevřete **Admin klienta**
-2. Přejděte do sekce **Procesy**
-
-   ![Processes menu](../../images/processes-menu.png)
-
-3. Vyberte importní proces
-
-4. Klikněte na **Spustit indexaci**
-
+2. Přejděte do sekce **Indexace**
+3. Vyberte indexovat **Objekt** nebo **Model**
 ---
 
 ## Typy indexace
