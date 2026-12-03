@@ -5,7 +5,7 @@ Kramerius je systém pro správu digitálních knihoven, který poskytuje komple
 Toto REST API je standardně dostupné na nainstalovaném serveru pod kontextem: `~/search/api/*` a je formálně rozděleno na tři části:
 
 - **[Klientská část](https://kramerius.inovatika.dev/search/openapi/client/v7.0/index.html)**: Umožňuje uživatelům přistupovat k dostupným zdrojům knihovny.
-- **[Administrační část](https://kramerius-admin.inovatika.dev/search/openapi/admin/v7.0/index.html)**: Slouží pro správu a údržbu systému.
+- **[Administrační část](https://kramerius.inovatika.dev/search/openapi/admin/v7.0/index.html)**: Slouží pro správu a údržbu systému.
 - **[Externí část](https://k7.inovatika.dev/search/openapi/exts/v7.0/index.html)**: Endpointy pro podporu externích aplikací
 - **[OAI PMH](oai-pmh-protocol.md)**: OAI
 
