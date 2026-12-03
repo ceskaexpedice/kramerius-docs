@@ -42,6 +42,18 @@ Každá instalace má vlastní realm.
 - attributes (eduPerson*)
 
 ---
+## Nastavení sledování uživatelkých událostí
+
+Pro události typu přihlášení, získání tokenu je nutné zapnout sledování událostí.  To je možné dle následujícího nastavení:
+
+```
+Realm settings > User events settings > Save settings = On 
+```
+
+
+
+
+---
 
 ## Údaje pro připojení aplikace Uživatelské účty
 Aplikace se ke Keycloaku připojuje pomocí servisního účtu. Přihlašovací údaje a URL se nastavují v souboru configuration.properties:
