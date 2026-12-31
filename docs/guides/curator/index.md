@@ -2,37 +2,23 @@
 
 Tato sekce obsahuje praktické návody pro kurátory a správce digitálního obsahu. Zaměřuje se na běžné pracovní činnosti prováděné v systému Kramerius a popisuje jednotlivé postupy krok za krokem.
 
-## [Pracovní postupy (Workflows)](workflows/index.md)
+### [ČDK](cdk/index.md)
 
-Popisují kompletní pracovní procesy složené z více navazujících kroků.
+### [Konfigurace Web klienta](ui-config.md)
 
-Typické příklady:
+### [Migrace indexu](index-migration.md)
 
-- import a následná indexace dokumentů
-- vytvoření a publikace nové sbírky
+### [Import](import.md)
 
----
+### [Indexace](indexing.md)
 
-## [Jednotlivé úkoly (Tasks)](tasks/index.md)
+### [Vybudovat index z podkladových dat](build-index.md)
 
-Popisují konkrétní činnosti, které lze provádět samostatně a které bývají součástí větších pracovních postupů.
+### [Sbírky](collections.md)
 
-Typické příklady:
+### [Zapojení knihovny do SDNNT](dnnt-onboarding.md)
 
-- spuštění importu
-- sledování běžícího procesu
-- zobrazení logu procesu
-
----
-
-## [Řešení problémů (Troubleshooting)](troubleshooting/index.md)
-
-Pomáhá řešit nejčastější problémy, se kterými se může kurátor při práci setkat.
-
-Typické příklady:
-
-- import skončil chybou
-- proces se zasekl nebo neběží
+### [Změna příznaku licence](change-policy-flag.md)
 
 ---
 

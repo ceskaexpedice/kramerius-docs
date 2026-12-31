@@ -1,4 +1,4 @@
-[Úvod](../../../index.md) > [Návody](../../../guides/index.md) / [Kurátor](../../curator/index.md) / [Úlohy](index.md)
+[Úvod](../../index.md) > [Návody](../index.md) / [Kurátor](index.md) / [Úlohy](tasks/index.md)
 
 # Konfigurace Web klienta (v3)
 
