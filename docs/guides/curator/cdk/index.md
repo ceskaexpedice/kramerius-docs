@@ -6,8 +6,11 @@ Tato část obsahuje praktické návody pro kurátory centrální České digit�
 
 Návody popisují běžné kurátorské úlohy související se správou ČDK. Podrobnosti o architektuře, konfiguraci a REST API naleznete v příslušných kapitolách dokumentace.
 
-### [Zapojení knihovny do České digitální knihovny](library-cdk-onboarding-guide.md) 
-Postup připojení nové zdrojové knihovny, ověření komunikace a spuštění úvodní migrace.
+### [ČDK sbírky - vytvoření nové](collection-cdk-create.md)
+
+### [ČDK sbírky - vytvoření nové ze zdrojové sbírky](collection-cdk-create-from-source.md)
+
+### [Zapojení knihovny do České digitální knihovny](library-cdk-onboarding-guide.md)
 
 ## Navazujici dokumentace
 
